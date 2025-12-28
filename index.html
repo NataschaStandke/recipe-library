@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe library</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <h1>Welcome to the Recipe library!</h1>
+    <p>Select the filters to get the right recommendations.</p>
+
+    <!-- Cuisine Filters -->
+    <div class="filters">
+        <h3>Cuisine</h3>
+        <div id="cuisine-filters">
+            <button class="filter-btn" data-cuisine="all">All</button>
+            <button class="filter-btn" data-cuisine="italian">Italian</button>
+            <button class="filter-btn" data-cuisine="american">American</button>
+            <button class="filter-btn" data-cuisine="balanced">Balanced</button>
+            <button class="filter-btn" data-cuisine="chinese">Chinese</button>
+        </div>
+
+        <h3>Cooking Time</h3>
+        <div id="time-filters">
+            <button class="time-btn" data-time="all">All</button>
+            <button class="time-btn" data-time="30">≤ 30 min</button>
+            <button class="time-btn" data-time="60">30–60 min</button>
+            <button class="time-btn" data-time="over60">≥ 60 min</button>
+        </div>
+    </div>
+
+    <!-- Cards will be added here -->
+    <section id="recipes-container"></section>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
